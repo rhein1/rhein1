@@ -169,16 +169,16 @@ function summarizePublicActivity({ user, repos, events }, now = new Date()) {
 
 function renderSignal(summary) {
   const metrics = [
-    ["PUBLIC REPOS", summary.publicRepos, "#68e3ea"],
-    ["ORIGINAL BUILDS", summary.originalRepos, "#78e6ec"],
-    ["STARS ON BUILDS", summary.stars, "#9adfdc"],
+    ["PUBLIC REPOS", summary.publicRepos, "#e8613a"],
+    ["ORIGINAL BUILDS", summary.originalRepos, "#f07a58"],
+    ["STARS ON BUILDS", summary.stars, "#f2a394"],
     ["FORKS OF BUILDS", summary.forks, "#e6b091"],
-    ["ACTIVE IN 90D", summary.activeRepos90d, "#ff8062"],
+    ["ACTIVE IN 90D", summary.activeRepos90d, "#f4c46e"],
   ];
   const cards = metrics.map(([label, value, color], index) => {
     const x = 36 + index * 224;
     return `<g transform="translate(${x} 82)">
-      <rect width="208" height="112" rx="16" fill="#0e1e32" stroke="${color}" stroke-opacity="0.48"/>
+      <rect width="208" height="112" rx="16" fill="#111a2e" stroke="${color}" stroke-opacity="0.48"/>
       <text x="18" y="31" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.4" fill="#93a8c0">${escapeXml(label)}</text>
       <text x="18" y="81" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="850" fill="${color}">${escapeXml(value)}</text>
     </g>`;
@@ -192,13 +192,13 @@ function renderSignal(summary) {
   <desc id="desc">Public repository, original build, star, fork, and recent activity totals generated from the GitHub public API.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071321"/>
-      <stop offset="1" stop-color="#111f35"/>
+      <stop offset="0" stop-color="#0c1222"/>
+      <stop offset="1" stop-color="#121a2d"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#45d6df"/>
-      <stop offset="0.54" stop-color="#78e6ec"/>
-      <stop offset="1" stop-color="#ff7453"/>
+      <stop offset="0" stop-color="#e8613a"/>
+      <stop offset="0.54" stop-color="#f07a58"/>
+      <stop offset="1" stop-color="#f07a58"/>
     </linearGradient>
     <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
       <path d="M44 0H0V44" fill="none" stroke="#6f86a8" stroke-opacity="0.06"/>
@@ -206,10 +206,10 @@ function renderSignal(summary) {
   </defs>
   <rect width="1200" height="250" rx="24" fill="url(#bg)"/>
   <rect width="1200" height="250" rx="24" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1198" height="248" rx="23" fill="none" stroke="#45617c" stroke-opacity="0.45"/>
+  <rect x="1" y="1" width="1198" height="248" rx="23" fill="none" stroke="#3d4d68" stroke-opacity="0.45"/>
   <text x="36" y="36" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="850" letter-spacing="2.4" fill="#e8f4fb">PUBLIC BUILD SIGNAL</text>
   <text x="36" y="60" font-family="Inter, Arial, sans-serif" font-size="12" fill="#91a5c1">GitHub public API / owned public repositories / no private activity</text>
-  <text x="1164" y="36" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.25" fill="#67dce4">REFRESHED BY GITHUB ACTIONS</text>
+  <text x="1164" y="36" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.25" fill="#e8613a">REFRESHED BY GITHUB ACTIONS</text>
   <path d="M36 70H1164" stroke="url(#accent)" stroke-opacity="0.5"/>
   ${cards}
   <text x="36" y="226" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="750" letter-spacing="1.35" fill="#91a5c1">PRIMARY LANGUAGES / ${languages}</text>
@@ -221,15 +221,15 @@ function renderSignal(summary) {
 
 function renderShippingPulse(summary) {
   const metrics = [
-    ["PUSH EVENTS", summary.pushEvents, "#68e3ea"],
-    ["PR EVENTS", summary.pullRequestEvents, "#78e6ec"],
+    ["PUSH EVENTS", summary.pushEvents, "#e8613a"],
+    ["PR EVENTS", summary.pullRequestEvents, "#f07a58"],
     ["REPOS PUSHED", summary.reposPushed, "#e6b091"],
-    ["ACTIVE DAYS", summary.eventDays, "#ff8062"],
+    ["ACTIVE DAYS", summary.eventDays, "#f4c46e"],
   ];
   const metricCards = metrics.map(([label, value, color], index) => {
     const x = 36 + index * 170;
     return `<g transform="translate(${x} 88)">
-      <rect width="158" height="66" rx="13" fill="#0e1e32" stroke="${color}" stroke-opacity="0.42"/>
+      <rect width="158" height="66" rx="13" fill="#111a2e" stroke="${color}" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">${escapeXml(label)}</text>
       <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="${color}">${escapeXml(value)}</text>
     </g>`;
@@ -242,7 +242,7 @@ function renderShippingPulse(summary) {
     const x = 57 + index * slotWidth + (slotWidth - barWidth) / 2;
     const height = count === 0 ? 3 : Math.max(9, Math.round((count / maxPushes) * 142));
     const y = 359 - height;
-    const color = count === 0 ? "#29415c" : count === maxPushes ? "#ff8062" : "#68e3ea";
+    const color = count === 0 ? "#29415c" : count === maxPushes ? "#f4c46e" : "#e8613a";
     return `<g>
       <rect x="${x.toFixed(2)}" y="${y}" width="${barWidth.toFixed(2)}" height="${height}" rx="4" fill="${color}" fill-opacity="${count === 0 ? "0.55" : "0.9"}"/>
       <title>${escapeXml(date)}: ${escapeXml(count)} public push event${count === 1 ? "" : "s"}</title>
@@ -253,7 +253,7 @@ function renderShippingPulse(summary) {
     const y = 146 + index * 62;
     const name = repo.name.length > 31 ? `${repo.name.slice(0, 28)}...` : repo.name;
     return `<g>
-      <circle cx="778" cy="${y - 4}" r="5" fill="${index === 0 ? "#ff8062" : "#68e3ea"}"/>
+      <circle cx="778" cy="${y - 4}" r="5" fill="${index === 0 ? "#f4c46e" : "#e8613a"}"/>
       <text x="794" y="${y}" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">${escapeXml(name)}</text>
       <text x="794" y="${y + 21}" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.7" fill="#8298b4">PUSHED ${escapeXml(repo.pushedDate)} / ${escapeXml(repo.language.toUpperCase())} / ${escapeXml(repo.stars)} STARS</text>
 ${index < summary.recentRepos.length - 1 ? `      <path d="M778 ${y + 37}H1137" stroke="#49627e" stroke-opacity="0.28"/>
@@ -269,13 +269,13 @@ ${index < summary.recentRepos.length - 1 ? `      <path d="M778 ${y + 37}H1137" 
   <desc id="desc">Recent public push-event cadence and recently pushed original repositories, generated from the capped GitHub public events feed.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071321"/>
-      <stop offset="1" stop-color="#111f35"/>
+      <stop offset="0" stop-color="#0c1222"/>
+      <stop offset="1" stop-color="#121a2d"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#45d6df"/>
-      <stop offset="0.54" stop-color="#78e6ec"/>
-      <stop offset="1" stop-color="#ff7453"/>
+      <stop offset="0" stop-color="#e8613a"/>
+      <stop offset="0.54" stop-color="#f07a58"/>
+      <stop offset="1" stop-color="#f07a58"/>
     </linearGradient>
     <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
       <path d="M44 0H0V44" fill="none" stroke="#6f86a8" stroke-opacity="0.06"/>
@@ -283,24 +283,24 @@ ${index < summary.recentRepos.length - 1 ? `      <path d="M778 ${y + 37}H1137" 
   </defs>
   <rect width="1200" height="450" rx="24" fill="url(#bg)"/>
   <rect width="1200" height="450" rx="24" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1198" height="448" rx="23" fill="none" stroke="#45617c" stroke-opacity="0.45"/>
+  <rect x="1" y="1" width="1198" height="448" rx="23" fill="none" stroke="#3d4d68" stroke-opacity="0.45"/>
   <text x="36" y="36" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="850" letter-spacing="2.4" fill="#e8f4fb">PUBLIC SHIPPING PULSE</text>
   <text x="36" y="60" font-family="Inter, Arial, sans-serif" font-size="12" fill="#91a5c1">Latest GitHub public events feed / owned original repositories / private activity excluded</text>
-  <text x="1164" y="36" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.25" fill="#67dce4">${escapeXml(summary.feedDays)}-DAY OBSERVED FEED</text>
+  <text x="1164" y="36" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.25" fill="#e8613a">${escapeXml(summary.feedDays)}-DAY OBSERVED FEED</text>
   <path d="M36 70H1164" stroke="url(#accent)" stroke-opacity="0.5"/>
   ${metricCards}
-  <rect x="36" y="171" width="690" height="230" rx="16" fill="#0b192b" stroke="#45617c" stroke-opacity="0.36"/>
+  <rect x="36" y="171" width="690" height="230" rx="16" fill="#0b192b" stroke="#3d4d68" stroke-opacity="0.36"/>
   <text x="57" y="198" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.25" fill="#93a8c0">PUBLIC PUSH CADENCE</text>
   <path d="M57 359H701" stroke="#49627e" stroke-opacity="0.38"/>
   ${bars}
   <text x="57" y="383" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">${escapeXml(firstDate)}</text>
   <text x="379" y="383" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">${escapeXml(middleDate)}</text>
   <text x="701" y="383" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">${escapeXml(lastDate)}</text>
-  <rect x="746" y="88" width="418" height="313" rx="16" fill="#0b192b" stroke="#45617c" stroke-opacity="0.36"/>
+  <rect x="746" y="88" width="418" height="313" rx="16" fill="#0b192b" stroke="#3d4d68" stroke-opacity="0.36"/>
   <text x="778" y="118" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.25" fill="#93a8c0">RECENT ORIGINAL BUILDS</text>
   ${recentRows || `<text x="778" y="160" font-family="Inter, Arial, sans-serif" font-size="13" fill="#8298b4">No recent public repository activity reported.</text>`}
   <text x="36" y="426" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#7187a3">GitHub&apos;s public events endpoint is capped; this is not a complete contribution ledger or proof of adoption.</text>
-  <text x="1164" y="426" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#67dce4">REFRESHED BY GITHUB ACTIONS</text>
+  <text x="1164" y="426" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#e8613a">REFRESHED BY GITHUB ACTIONS</text>
   <rect x="0" y="446" width="1200" height="4" fill="url(#accent)"/>
 </svg>
 `;

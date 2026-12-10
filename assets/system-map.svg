@@ -3,31 +3,31 @@
   <desc id="desc">An owner mandate flows through governance, execution, proof, and commerce layers.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071321"/>
+      <stop offset="0" stop-color="#0c1222"/>
       <stop offset="1" stop-color="#101e33"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#45d6df"/>
-      <stop offset="1" stop-color="#ff7453"/>
+      <stop offset="0" stop-color="#e8613a"/>
+      <stop offset="1" stop-color="#f07a58"/>
     </linearGradient>
   </defs>
 
   <rect width="1200" height="430" rx="26" fill="url(#bg)"/>
   <path d="M0 86H1200M0 344H1200M150 0V430M600 0V430M1050 0V430" stroke="#31425d" stroke-opacity="0.28"/>
-  <circle cx="1090" cy="22" r="190" fill="#45d6df" opacity="0.045"/>
-  <circle cx="105" cy="430" r="190" fill="#ff7453" opacity="0.05"/>
+  <circle cx="1090" cy="22" r="190" fill="#e8613a" opacity="0.045"/>
+  <circle cx="105" cy="430" r="190" fill="#f07a58" opacity="0.05"/>
 
   <text x="600" y="48" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#91a5c1">THE OWNER'S INTENT STAYS ATTACHED TO THE WORK</text>
 
   <g transform="translate(42 88)">
-    <rect width="196" height="252" rx="24" fill="#0d1c30" stroke="#45d6df" stroke-opacity="0.5" stroke-width="2"/>
-    <circle cx="98" cy="58" r="31" fill="#45d6df" opacity="0.14"/>
+    <rect width="196" height="252" rx="24" fill="#0d1c30" stroke="#e8613a" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="98" cy="58" r="31" fill="#e8613a" opacity="0.14"/>
     <path d="M82 58l11 11 22-27" fill="none" stroke="#79e7ec" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="98" y="113" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#f7fbff">GOVERN</text>
     <text x="98" y="143" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#aab9cd">mandates · budgets</text>
     <text x="98" y="164" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#aab9cd">approvals · stop controls</text>
     <rect x="28" y="196" width="140" height="28" rx="14" fill="#11263d"/>
-    <text x="98" y="215" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#45d6df">HARNESS · ECF</text>
+    <text x="98" y="215" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#e8613a">HARNESS · ECF</text>
   </g>
 
   <path d="M253 214H302" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
@@ -62,8 +62,8 @@
   <path d="M828 204l12 10-12 10" fill="none" stroke="#ff987d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 
   <g transform="translate(846 88)">
-    <rect width="312" height="252" rx="24" fill="#0d1c30" stroke="#ff7453" stroke-opacity="0.56" stroke-width="2"/>
-    <circle cx="68" cy="58" r="31" fill="#ff7453" opacity="0.13"/>
+    <rect width="312" height="252" rx="24" fill="#0d1c30" stroke="#f07a58" stroke-opacity="0.56" stroke-width="2"/>
+    <circle cx="68" cy="58" r="31" fill="#f07a58" opacity="0.13"/>
     <path d="M48 58h40M68 38v40M51 45l34 26M85 45L51 71" fill="none" stroke="#ff9d84" stroke-width="3.2" stroke-linecap="round"/>
     <text x="116" y="54" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#f7fbff">TRANSACT</text>
     <text x="116" y="77" font-family="Inter, Arial, sans-serif" font-size="13" fill="#aab9cd">discover · match · settle</text>
@@ -81,5 +81,5 @@
   </g>
 
   <rect x="250" y="378" width="700" height="34" rx="17" fill="url(#accent)" opacity="0.96"/>
-  <text x="600" y="401" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="900" letter-spacing="1.35" fill="#071321">BOUNDED AUTHORITY → VERIFIABLE OUTCOME → ACCOUNTABLE COMMERCE</text>
+  <text x="600" y="401" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="900" letter-spacing="1.35" fill="#0c1222">BOUNDED AUTHORITY → VERIFIABLE OUTCOME → ACCOUNTABLE COMMERCE</text>
 </svg>
