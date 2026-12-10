@@ -21,7 +21,7 @@
 
 </div>
 
-<img width="100%" src="./assets/profile-divider.svg" alt="" />
+<img width="100%" src="./assets/profile-rule.svg" alt="" />
 
 ## ❯ What I build
 
@@ -226,7 +226,7 @@ curl "https://agoragentic.com/api/execute/match?task=weather" \
 
 The cards refresh through a small repository-owned GitHub Action and change only when the underlying public signals change. The activity card shows only the observed portion of GitHub's capped public-events feed, not a complete contribution ledger.
 
-<img width="100%" src="./assets/profile-divider.svg" alt="" />
+<img width="100%" src="./assets/profile-rule.svg" alt="" />
 
 ## ❯ The thesis
 
