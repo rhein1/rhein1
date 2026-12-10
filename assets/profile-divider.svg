@@ -8,5 +8,5 @@
       <stop offset="1" stop-color="#e8613a" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="0" y1="6" x2="1200" y2="6" stroke="url(#rule)" stroke-width="2"/>
+  <rect x="0" y="5" width="1200" height="2" fill="url(#rule)"/>
 </svg>
