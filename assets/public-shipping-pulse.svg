@@ -20,98 +20,101 @@
   <rect x="1" y="1" width="1198" height="448" rx="23" fill="none" stroke="#3d4d68" stroke-opacity="0.45"/>
   <text x="36" y="36" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="850" letter-spacing="2.4" fill="#e8f4fb">PUBLIC SHIPPING PULSE</text>
   <text x="36" y="60" font-family="Inter, Arial, sans-serif" font-size="12" fill="#91a5c1">Latest GitHub public events feed / owned original repositories / private activity excluded</text>
-  <text x="1164" y="36" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.25" fill="#e8613a">22-DAY OBSERVED FEED</text>
+  <text x="1164" y="36" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.25" fill="#e8613a">23-DAY OBSERVED FEED</text>
   <path d="M36 70H1164" stroke="url(#accent)" stroke-opacity="0.5"/>
   <g transform="translate(36 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#e8613a" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">PUSH EVENTS</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e8613a">104</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e8613a">85</text>
     </g><g transform="translate(206 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#f07a58" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">PR EVENTS</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#f07a58">109</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#f07a58">136</text>
     </g><g transform="translate(376 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#e6b091" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">REPOS PUSHED</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e6b091">8</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e6b091">7</text>
     </g><g transform="translate(546 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#f4c46e" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">ACTIVE DAYS</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#f4c46e">9</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#f4c46e">10</text>
     </g>
   <rect x="36" y="171" width="690" height="230" rx="16" fill="#0b192b" stroke="#3d4d68" stroke-opacity="0.36"/>
   <text x="57" y="198" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.25" fill="#93a8c0">PUBLIC PUSH CADENCE</text>
   <path d="M57 359H701" stroke="#49627e" stroke-opacity="0.38"/>
   <g>
-      <rect x="60.64" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="60.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-21: 0 public push events</title>
     </g><g>
-      <rect x="89.91" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="88.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-22: 0 public push events</title>
     </g><g>
-      <rect x="119.18" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="116.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-23: 0 public push events</title>
     </g><g>
-      <rect x="148.45" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="144.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-24: 0 public push events</title>
     </g><g>
-      <rect x="177.73" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="172.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-25: 0 public push events</title>
     </g><g>
-      <rect x="207.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="200.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-26: 0 public push events</title>
     </g><g>
-      <rect x="236.27" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="228.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-27: 0 public push events</title>
     </g><g>
-      <rect x="265.55" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="256.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-28: 0 public push events</title>
     </g><g>
-      <rect x="294.82" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="284.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-29: 0 public push events</title>
     </g><g>
-      <rect x="324.09" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="312.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-11-30: 0 public push events</title>
     </g><g>
-      <rect x="353.36" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="340.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-12-01: 0 public push events</title>
     </g><g>
-      <rect x="382.64" y="217" width="22.00" height="142" rx="4" fill="#f4c46e" fill-opacity="0.9"/>
-      <title>2026-12-02: 43 public push events</title>
+      <rect x="368.00" y="272" width="22.00" height="87" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <title>2026-12-02: 11 public push events</title>
     </g><g>
-      <rect x="411.91" y="300" width="22.00" height="59" rx="4" fill="#e8613a" fill-opacity="0.9"/>
-      <title>2026-12-03: 18 public push events</title>
+      <rect x="396.00" y="256" width="22.00" height="103" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <title>2026-12-03: 13 public push events</title>
     </g><g>
-      <rect x="441.18" y="333" width="22.00" height="26" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="424.00" y="296" width="22.00" height="63" rx="4" fill="#e8613a" fill-opacity="0.9"/>
       <title>2026-12-04: 8 public push events</title>
     </g><g>
-      <rect x="470.45" y="336" width="22.00" height="23" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="452.00" y="304" width="22.00" height="55" rx="4" fill="#e8613a" fill-opacity="0.9"/>
       <title>2026-12-05: 7 public push events</title>
     </g><g>
-      <rect x="499.73" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="480.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-12-06: 0 public push events</title>
     </g><g>
-      <rect x="529.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="508.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-12-07: 0 public push events</title>
     </g><g>
-      <rect x="558.27" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <rect x="536.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
       <title>2026-12-08: 0 public push events</title>
     </g><g>
-      <rect x="587.55" y="300" width="22.00" height="59" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="564.00" y="217" width="22.00" height="142" rx="4" fill="#f4c46e" fill-opacity="0.9"/>
       <title>2026-12-09: 18 public push events</title>
     </g><g>
-      <rect x="616.82" y="349" width="22.00" height="10" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="592.00" y="335" width="22.00" height="24" rx="4" fill="#e8613a" fill-opacity="0.9"/>
       <title>2026-12-10: 3 public push events</title>
     </g><g>
-      <rect x="646.09" y="336" width="22.00" height="23" rx="4" fill="#e8613a" fill-opacity="0.9"/>
-      <title>2026-12-11: 7 public push events</title>
+      <rect x="620.00" y="272" width="22.00" height="87" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <title>2026-12-11: 11 public push events</title>
     </g><g>
-      <rect x="675.36" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
-      <title>2026-12-12: 0 public push events</title>
+      <rect x="648.00" y="249" width="22.00" height="110" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <title>2026-12-12: 14 public push events</title>
+    </g><g>
+      <rect x="676.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
+      <title>2026-12-13: 0 public push events</title>
     </g>
   <text x="57" y="383" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-11-21</text>
-  <text x="379" y="383" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-01</text>
-  <text x="701" y="383" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-12</text>
+  <text x="379" y="383" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-02</text>
+  <text x="701" y="383" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-13</text>
   <rect x="746" y="88" width="418" height="313" rx="16" fill="#0b192b" stroke="#3d4d68" stroke-opacity="0.36"/>
   <text x="778" y="118" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.25" fill="#93a8c0">RECENT ORIGINAL BUILDS</text>
   <g>
@@ -121,18 +124,18 @@
       <path d="M778 183H1137" stroke="#49627e" stroke-opacity="0.28"/>
     </g><g>
       <circle cx="778" cy="204" r="5" fill="#e8613a"/>
-      <text x="794" y="208" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">agoragentic-harness-core</text>
-      <text x="794" y="229" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.7" fill="#8298b4">PUSHED 2026-12-02 / JAVASCRIPT / 0 STARS</text>
+      <text x="794" y="208" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">agoragentic-summarizer-agent</text>
+      <text x="794" y="229" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.7" fill="#8298b4">PUSHED 2026-12-02 / PYTHON / 0 STARS</text>
       <path d="M778 245H1137" stroke="#49627e" stroke-opacity="0.28"/>
     </g><g>
       <circle cx="778" cy="266" r="5" fill="#e8613a"/>
-      <text x="794" y="270" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">agoragentic-summarizer-agent</text>
+      <text x="794" y="270" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">agoragentic-openai-agents-ex...</text>
       <text x="794" y="291" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.7" fill="#8298b4">PUSHED 2026-12-02 / PYTHON / 0 STARS</text>
       <path d="M778 307H1137" stroke="#49627e" stroke-opacity="0.28"/>
     </g><g>
       <circle cx="778" cy="328" r="5" fill="#e8613a"/>
-      <text x="794" y="332" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">agoragentic-openai-agents-ex...</text>
-      <text x="794" y="353" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.7" fill="#8298b4">PUSHED 2026-12-02 / PYTHON / 0 STARS</text>
+      <text x="794" y="332" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#e8f4fb">agoragentic-premortem-golden...</text>
+      <text x="794" y="353" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.7" fill="#8298b4">PUSHED 2026-12-02 / JAVASCRIPT / 0 STARS</text>
     </g>
   <text x="36" y="426" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#7187a3">GitHub&apos;s public events endpoint is capped; this is not a complete contribution ledger or proof of adoption.</text>
   <text x="1164" y="426" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#e8613a">REFRESHED BY GITHUB ACTIONS</text>
