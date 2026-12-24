@@ -25,15 +25,15 @@
   <g transform="translate(36 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#e8613a" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">PUSH EVENTS</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e8613a">68</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e8613a">46</text>
     </g><g transform="translate(206 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#f07a58" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">PR EVENTS</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#f07a58">114</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#f07a58">132</text>
     </g><g transform="translate(376 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#e6b091" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">REPOS PUSHED</text>
-      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e6b091">8</text>
+      <text x="14" y="52" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="850" fill="#e6b091">9</text>
     </g><g transform="translate(546 88)">
       <rect width="158" height="66" rx="13" fill="#111a2e" stroke="#f4c46e" stroke-opacity="0.42"/>
       <text x="14" y="24" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="1.15" fill="#93a8c0">ACTIVE DAYS</text>
@@ -43,30 +43,30 @@
   <text x="57" y="198" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.25" fill="#93a8c0">PUBLIC PUSH CADENCE</text>
   <path d="M57 359H701" stroke="#49627e" stroke-opacity="0.38"/>
   <g>
-      <rect x="92.00" y="341" width="22.00" height="18" rx="4" fill="#e8613a" fill-opacity="0.9"/>
-      <title>2026-12-17: 4 public push events</title>
+      <rect x="92.00" y="318" width="22.00" height="41" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <title>2026-12-18: 4 public push events</title>
     </g><g>
-      <rect x="184.00" y="217" width="22.00" height="142" rx="4" fill="#f4c46e" fill-opacity="0.9"/>
-      <title>2026-12-18: 31 public push events</title>
-    </g><g>
-      <rect x="276.00" y="345" width="22.00" height="14" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="184.00" y="329" width="22.00" height="30" rx="4" fill="#e8613a" fill-opacity="0.9"/>
       <title>2026-12-19: 3 public push events</title>
     </g><g>
-      <rect x="368.00" y="332" width="22.00" height="27" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="276.00" y="298" width="22.00" height="61" rx="4" fill="#e8613a" fill-opacity="0.9"/>
       <title>2026-12-20: 6 public push events</title>
     </g><g>
-      <rect x="460.00" y="304" width="22.00" height="55" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <rect x="368.00" y="237" width="22.00" height="122" rx="4" fill="#e8613a" fill-opacity="0.9"/>
       <title>2026-12-21: 12 public push events</title>
     </g><g>
-      <rect x="552.00" y="304" width="22.00" height="55" rx="4" fill="#e8613a" fill-opacity="0.9"/>
-      <title>2026-12-22: 12 public push events</title>
+      <rect x="460.00" y="217" width="22.00" height="142" rx="4" fill="#f4c46e" fill-opacity="0.9"/>
+      <title>2026-12-22: 14 public push events</title>
+    </g><g>
+      <rect x="552.00" y="288" width="22.00" height="71" rx="4" fill="#e8613a" fill-opacity="0.9"/>
+      <title>2026-12-23: 7 public push events</title>
     </g><g>
       <rect x="644.00" y="356" width="22.00" height="3" rx="4" fill="#29415c" fill-opacity="0.55"/>
-      <title>2026-12-23: 0 public push events</title>
+      <title>2026-12-24: 0 public push events</title>
     </g>
-  <text x="57" y="383" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-17</text>
-  <text x="379" y="383" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-20</text>
-  <text x="701" y="383" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-23</text>
+  <text x="57" y="383" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-18</text>
+  <text x="379" y="383" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-21</text>
+  <text x="701" y="383" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#7187a3">2026-12-24</text>
   <rect x="746" y="88" width="418" height="313" rx="16" fill="#0b192b" stroke="#3d4d68" stroke-opacity="0.36"/>
   <text x="778" y="118" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.25" fill="#93a8c0">RECENT ORIGINAL BUILDS</text>
   <g>
